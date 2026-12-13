@@ -1,4 +1,6 @@
 A07 VIBRANT VISUALS UNLOCKER
+Nota los textura lo quitan 
+cómodos: /function a07/activar
 
 Versión: 1.0.0 Stable
 Plataforma: Minecraft Bedrock
