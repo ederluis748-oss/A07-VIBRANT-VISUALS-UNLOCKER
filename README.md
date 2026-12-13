@@ -1,2 +1,4 @@
 # A07-VIBRANT-VISUALS-UNLOCKER
 Investigación de compatibilidad de Vibrant Visuals en Minecraft Bedrock para Samsung Galaxy A07 4G. Herramienta experimental de diagnóstico.
+
+A07 VIBRANT VISUALS UNLOCKER  Proyecto experimental para investigar la compatibilidad gráfica de Minecraft Bedrock 26.70 en el Samsung Galaxy A07 4G.  Dispositivo de prueba:  - Samsung Galaxy A07 4G - Procesador MediaTek Helio G99 - GPU Mali-G57 MC2 - 6 GB de RAM  Objetivo: investigar por qué Vibrant Visuals aparece bloqueado y documentar posibles soluciones oficiales para ampliar la compatibilidad gráfica.  Estado: Stable (versión del proyecto de diagnóstico).  Importante: este proyecto no desbloquea Vibrant Visuals ni modifica RenderDragon o los controladores gráficos. Es una herramienta experimental de diagnóstico y documentación.  Creado para la comunidad de Minecraft Bedrock.
