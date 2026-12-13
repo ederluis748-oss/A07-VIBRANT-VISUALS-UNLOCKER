@@ -1,4 +1,8 @@
+NOTA: LA TEXTURA PUEDEN QUITAE LOS REALES VISUALS 
+
+
 A07 VIBRANT VISUALS UNLOCKER
+
 
 Versión: 1.0.0 Stable
 Plataforma: Minecraft Bedrock
