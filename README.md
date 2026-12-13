@@ -25,4 +25,6 @@ Versión inicial de diagnóstico y documentación.
 
 Autor
 
-ederluis748-oss
+ederluis748-os
+ya tengo la versión 4 i definitivamente 
+Release V4.1.1 - A07 Vibrant Visuals Unlocker
